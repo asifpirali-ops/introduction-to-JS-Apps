@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>practice</title>
+    </head>
+    <body>
+        <script>
+            var choice=prompt("Welcome to Area Calculator.Please Enter your choice\n1. Area of Square\n2. Area of Circle\n3. Area of Rectengle\n4. Area of Parrallelogram")
+            if (Choice == "1"){
+                var r=prompt("Enter the radius of circle");
+                var result="3.14"*Number(r)*Number(r);
+                alert('The Area is '+result);
+            }
+             if (Choice == "2"){
+                var l=prompt("Enter the Length");
+                var b=prompt("Enter the breadth");
+                var result=Number(l)*Number(b);
+                alert('The Area is '+result) ;
+            }
+             if (Choice == "3"){
+                var h=prompt("Enter the hieght");
+                var b=prompt("Enter the base");
+                var result=Number(h)*Number(b)/2;
+                alert('The Area is '+result);
+            }
+              if (Choice == "4"){
+                var h=prompt("Enter the hieght");
+                var b=prompt("Enter the corresponding base");
+                var result=Number(h)*Number(b);
+                alert('The Area is '+result) ;
+            }
+            
+        </script>
+    </body>
+</html>
